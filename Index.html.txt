@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Gaming Consoles</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: #333;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px 25px;
+            margin: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        #result {
+            margin-top: 30px;
+            font-size: 20px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to the Best Console Finder!</h1>
+    <p>Press a button to see the top choice for each console.</p>
+
+    <button onclick="showConsole('PS5')">PlayStation 5</button>
+    <button onclick="showConsole('Xbox')">Xbox Series X</button>
+    <button onclick="showConsole('Nintendo')">Nintendo Switch</button>
+    <button onclick="showConsole('Any')">Any Console</button>
+
+    <div id="result"></div>
+
+    <script>
+        function showConsole(console) {
+            let message = "";
+            switch(console) {
+                case 'PS5':
+                    message = "The best for next-gen gaming and exclusive titles!";
+                    break;
+                case 'Xbox':
+                    message = "Great for Game Pass and high-end performance!";
+                    break;
+                case 'Nintendo':
+                    message = "Perfect for portable gaming and fun family games!";
+                    break;
+                case 'Any':
+                    message = "All consoles are great! Choose what fits your style!";
+                    break;
+            }
+            document.getElementById('result').innerText = message;
+        }
+    </script>
+
+</body>
+</html>
